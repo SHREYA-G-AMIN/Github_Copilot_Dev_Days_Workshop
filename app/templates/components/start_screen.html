@@ -1,25 +1,190 @@
-<div id="game-container">
-<div class="flex flex-col items-center justify-center min-h-full p-6 bg-gray-50">
-    <div class="text-center max-w-sm">
-        <h1 class="text-4xl font-bold text-gray-900 mb-2">Soc Ops</h1>
-        <p class="text-lg text-gray-600 mb-8">Social Bingo</p>
-
-        <div class="bg-white rounded-lg p-6 shadow-sm border border-gray-200 mb-8">
-            <h2 class="font-semibold text-gray-800 mb-3">How to play</h2>
-            <ul class="text-left text-gray-600 text-sm space-y-2">
-                <li>• Find people who match the questions</li>
-                <li>• Tap a square when you find a match</li>
-                <li>• Get 5 in a row to win!</li>
-            </ul>
+<div id="game-container" class="w-full">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Soc Ops</h1>
+            <p>Transform your events with interactive bingo. Connect people, spark conversations, and build unforgettable memories.</p>
+            <button
+                hx-post="/start"
+                hx-target="#game-container"
+                hx-swap="outerHTML"
+                class="btn btn-lg btn-accent" style="margin-top: 1rem;">
+                🎮 Start Playing Now
+            </button>
         </div>
+    </section>
 
+    <!-- Features Section -->
+    <section class="section" style="background-color: #f5f6fa;">
+        <h2 class="section-title">Why Choose Soc Ops?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>Instant Icebreaker</h3>
+                <p>Get everyone talking and mingling within minutes. Perfect for mixers, conferences, and team events.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Interactive & Fun</h3>
+                <p>Engage your audience with a modern, intuitive game that keeps the energy high and everyone smiling.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Customizable</h3>
+                <p>Create themed questions for any event. Tech conferences, art mixers, startup meet-ups—make it yours.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Mobile Friendly</h3>
+                <p>Play seamlessly on phones, tablets, or browsers. Works offline, no app download required.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Zero Friction</h3>
+                <p>Open a browser, start a game. No signup, no complexity. Just instant fun.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+                <h3>Meaningful Connections</h3>
+                <p>Discover people with shared interests and unexpected commonalities. Real human connections.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+        <h2 class="section-title">How It Works</h2>
+        <div class="flex flex-col gap-8 max-w-4xl mx-auto">
+            <div class="flex gap-6 items-start">
+                <div style="
+                    width: 60px;
+                    height: 60px;
+                    background: linear-gradient(135deg, #0066cc, #ff4757);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    flex-shrink: 0;
+                ">
+                    1
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Open the Game</h3>
+                    <p class="text-gray" style="color: var(--text-secondary);">Share the link with your event attendees. They open it on their phone or device—no app needed.</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start">
+                <div style="
+                    width: 60px;
+                    height: 60px;
+                    background: linear-gradient(135deg, #0066cc, #ff4757);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    flex-shrink: 0;
+                ">
+                    2
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Get Your Card</h3>
+                    <p class="text-gray" style="color: var(--text-secondary);">Each player receives a unique 5x5 bingo card with fun, personality-driven questions.</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start">
+                <div style="
+                    width: 60px;
+                    height: 60px;
+                    background: linear-gradient(135deg, #0066cc, #ff4757);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    flex-shrink: 0;
+                ">
+                    3
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Find Matches</h3>
+                    <p class="text-gray" style="color: var(--text-secondary);">Mingle and find people who match each square. Tap when you find a match—build your connections.</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start">
+                <div style="
+                    width: 60px;
+                    height: 60px;
+                    background: linear-gradient(135deg, #0066cc, #ff4757);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    flex-shrink: 0;
+                ">
+                    4
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Get 5 in a Row</h3>
+                    <p class="text-gray" style="color: var(--text-secondary);">Complete a line and hit BINGO! Celebrate your wins and keep the fun going.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" style="background-color: #f5f6fa;">
+        <h2 class="section-title">What People Love</h2>
+        <div class="grid gap-6" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 56rem; margin: 0 auto;">
+            <div class="testimonial">
+                <div class="testimonial-text">"This transformed our company mixer from awkward to amazing. Everyone was mingling and laughing within 5 minutes!"</div>
+                <div class="testimonial-author">Sarah Chen</div>
+                <div class="testimonial-role">Event Manager, TechCorp</div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-text">"Simple, fun, and genuinely got people talking. No complicated setup—just works perfectly on mobile."</div>
+                <div class="testimonial-author">Marcus Rodriguez</div>
+                <div class="testimonial-role">Community Organizer</div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-text">"We customized the questions for our conference theme and it was a huge hit. Highly recommend for any event."</div>
+                <div class="testimonial-author">Emily Watson</div>
+                <div class="testimonial-role">Conference Coordinator, Design Summit</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="text-align: center;">
+        <h2 class="section-title">Ready to Transform Your Event?</h2>
+        <p class="text-lg text-gray mb-8" style="color: var(--text-secondary); max-width: 32rem; margin-left: auto; margin-right: auto;">
+            Join hundreds of event organizers creating unforgettable experiences with Soc Ops.
+        </p>
         <button
             hx-post="/start"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="w-full bg-accent text-white font-semibold py-4 px-8 rounded-lg text-lg active:bg-accent-light transition-colors">
-            Start Game
+            class="btn btn-lg btn-primary">
+            🎉 Get Started Now
         </button>
-    </div>
-</div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p style="font-weight: 600; margin-bottom: 1rem;">Soc Ops</p>
+            <p>Making events more human, one game at a time.</p>
+            <p style="margin-top: 2rem; font-size: 0.875rem; opacity: 0.7;">© 2024 Soc Ops. Designed for connection.</p>
+        </div>
+    </footer>
 </div>

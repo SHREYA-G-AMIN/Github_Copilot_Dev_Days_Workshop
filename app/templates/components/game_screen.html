@@ -1,32 +1,32 @@
 <div id="game-container">
 <div class="flex flex-col min-h-full bg-gray-50">
-    <!-- Header -->
-    <header class="flex items-center justify-between p-3 bg-white border-b border-gray-200">
+    <!-- Arcade Cabinet Header -->
+    <header class="flex items-center justify-between p-3 bg-gray-100" style="border-bottom: 4px solid #ff006e; background: linear-gradient(90deg, rgba(255, 0, 110, 0.2), rgba(0, 240, 255, 0.2));">
         <button
             hx-post="/reset"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="text-gray-500 text-sm px-3 py-1.5 rounded active:bg-gray-100">
-            ← Back
+            style="border-color: #00f0ff; color: #00f0ff;">
+            ◀ BACK
         </button>
-        <h1 class="font-bold text-gray-900">Soc Ops</h1>
+        <h1 class="font-bold text-gray-900" style="color: #00f0ff; font-size: 1rem; letter-spacing: 3px; text-shadow: 0 0 10px #00f0ff;">SOC OPS</h1>
         <div class="w-16"></div>
     </header>
 
-    <!-- Instructions -->
-    <p class="text-center text-gray-500 text-sm py-2 px-4">
-        Tap a square when you find someone who matches it.
+    <!-- Game Status -->
+    <p class="text-center text-gray-500 text-sm py-2 px-4" style="color: #00f0ff; background: rgba(0, 240, 255, 0.05); border-bottom: 2px solid #00f0ff; font-size: 0.45rem;">
+        TAP SQUARES WHEN YOU FIND A MATCH
     </p>
 
-    <!-- Bingo indicator -->
+    <!-- Bingo Indicator -->
     {% if session.has_bingo %}
-    <div class="bg-amber-100 text-amber-800 text-center py-2 font-semibold text-sm">
-        🎉 BINGO! You got a line!
+    <div class="bg-amber-100 text-amber-800 text-center py-2 font-semibold text-sm" style="background: #ffff00; color: #0a0e27; border: 3px solid #ff006e; font-size: 0.6rem; animation: blink 0.3s infinite;">
+        ★★ BINGO! YOU GOT A LINE! ★★
     </div>
     {% endif %}
 
-    <!-- Board -->
-    <div class="flex-1 flex items-center justify-center p-3">
+    <!-- Board Container -->
+    <div class="flex-1 flex items-center justify-center p-3" style="background: radial-gradient(circle at center, rgba(0, 240, 255, 0.05), transparent);">
         {% include "components/bingo_board.html" %}
     </div>
 </div>
